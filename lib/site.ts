@@ -18,22 +18,16 @@ export const SITE_NAME = `${profile.name} · Portfolio`;
 /** Under 60 characters, so a search result shows all of it. */
 export const SITE_TITLE = `${profile.name} · AI Developer in Kamloops, BC, Canada`;
 
-/** Shared by the About FAQ, its structured data and the plain-text portfolio. */
-export const KAMLOOPS_PROJECT_FAQ: [string, string] = [
-  "How do I choose the best AI developer in Kamloops for my project?",
-  "Look for work that matches the problem you need to solve. Pooja Verma is a Kamloops AI developer available for commercial builds and grant-funded research. For teams that need search across their documents, she built a study assistant that helps 3,000+ Thompson Rivers University students find answers in course material. For teams evaluating machine learning models, her After Fire case study compares five models across 2,600 burned sites and shows where their predictions fell short.",
-];
-
 /** Under 160 characters, so it survives as a search snippet and a link preview. */
 export const SITE_DESCRIPTION =
-  "Pooja Verma is an AI developer in Kamloops, BC. Explore her machine learning case studies and get in touch about custom AI software or grant-funded research.";
+  `Award-winning AI developer in Kamloops, BC: RAG assistants, LLM products, ML models and AI automation, with a Best Paper Award and ${projects.length} case studies.`;
 
 /**
  * The longer, factual summary that structured data and AI assistants use.
- * Summarizes the public biography and case studies.
+ * Every claim here is on the page and in Pooja's resume.
  */
 export const SITE_SUMMARY =
-  `Pooja Verma is an AI developer and machine learning researcher based in Kamloops, British Columbia, Canada, completing a Bachelor of Computing Science at Thompson Rivers University (December 2026). Over four years at TRU she received at least $30,000 in combined project funding, grants and scholarships. She builds retrieval-augmented generation (RAG) assistants, LLM-powered products, machine learning models and the full-stack software around them. She is first author of a peer-reviewed deep learning paper on diabetic retinopathy detection (98.2% accuracy on APTOS 2019) that won a Best Paper Award, holds a UREAP Research Award and a TRU Student Sustainability Research Grant, and was a Mitacs-funded research intern at PataBid. Since 2024 she has trained frontier large language models at Outlier (Scale AI), designing coding benchmarks, RLHF and fine-tuning data. She explains AI launches on her YouTube channel, Beyond Prompt, and in the Benchmarked newsletter. Her systems have served 3,000+ students and 4,000+ retailers, and her portfolio documents ${projects.length} projects with measured results. She works with teams in Kamloops, across British Columbia and across Canada, in person or remotely, is open to relocation, and welcomes full-time roles, commercial AI projects and grant-funded collaborations.`;
+  `Pooja Verma is an AI developer and machine learning researcher based in Kamloops, British Columbia, Canada, completing a Bachelor of Computing Science at Thompson Rivers University (December 2026). She builds retrieval-augmented generation (RAG) assistants, LLM-powered products, machine learning models and the full-stack software around them. She is first author of a peer-reviewed deep learning paper on diabetic retinopathy detection (98.2% accuracy on APTOS 2019) that won a Best Paper Award, holds a UREAP Research Award and a TRU Student Sustainability Research Grant, and was a Mitacs-funded research intern at PataBid. Since 2024 she has trained frontier large language models at Outlier (Scale AI), designing coding benchmarks, RLHF and fine-tuning data. She explains AI launches on her YouTube channel, Beyond Prompt, and in the Benchmarked newsletter. Her systems have served 3,000+ students and 4,000+ retailers, and her portfolio documents ${projects.length} projects with measured results. She works with teams in Kamloops, across British Columbia and across Canada, in person or remotely, is open to relocation, and is available for full-time roles and AI projects.`;
 
 /**
  * What the site is about, for the assistants that still read the keywords tag
@@ -177,8 +171,7 @@ export function personSchema() {
           },
         ],
         award: [
-          "AI Hackathon winner, TRUSU AI Club (November 2026)",
-          "ICICET 2025 Best Paper Award for research on diabetic retinopathy detection",
+          "Best Paper Award, for \"Optimized Deep Learning Framework for Diabetic Retinopathy Detection and Classification Using Fundus Imaging\" (2026)",
           "Mitacs Business Strategy Internship (2026), research internship at PataBid",
           "UREAP Research Award, Thompson Rivers University ($6,000), for automated diabetic retinopathy detection, published in the Inspire Health Journal (2026)",
           "TRU Student Sustainability Research Grant ($2,500), for AI-driven post-wildfire ecosystem recovery research",
@@ -198,8 +191,7 @@ export function personSchema() {
             "@type": "Service",
             name: "AI development and applied machine learning",
             description:
-              "Project scoping, technical collaboration and end-to-end builds for commercial AI projects and grant-funded research in Kamloops and across Canada.",
-            url: `${SITE_URL}/work-with-me`,
+              "RAG systems, LLM evaluation, machine learning models and full-stack AI products, for projects, research and grants in British Columbia and across Canada.",
             areaServed: [
               { "@type": "City", name: "Kamloops" },
               { "@type": "AdministrativeArea", name: "British Columbia" },
