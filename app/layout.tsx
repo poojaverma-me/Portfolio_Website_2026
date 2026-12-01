@@ -50,12 +50,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
     // the plain-text versions for AI assistants (llmstxt.org)
-    types: {
-      "text/plain": [
-        { url: "/llms.txt", title: "Pooja Verma for AI assistants" },
-        { url: "/llms-full.txt", title: "Pooja Verma’s complete portfolio in plain text" },
-      ],
-    },
+    types: { "text/plain": [{ url: "/llms.txt", title: "Pooja Verma for AI assistants" }] },
   },
   openGraph: {
     type: "website",
