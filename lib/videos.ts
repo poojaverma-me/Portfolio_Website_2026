@@ -35,6 +35,62 @@ export const CHANNELS: Channel[] = [
     about: "The week's AI launches, checked against independent benchmarks.",
     videos: [
       {
+        id: "DMS_0K6P2l8",
+        title: "Opus 5.6 leaks, and Tidal deletes 27 million AI songs",
+        description:
+          "Tidal is removing every fully AI-generated song, around 27 million tracks, 96% of them never played. Plus Claude artifacts that now install as real apps, the Claude Opus 5.6 leaks, Google's Gemini Bots and Nvidia's free 3D library for robots.",
+        date: "Nov 27, 2026",
+        duration: "5:59",
+      },
+      {
+        id: "5sPhZHQpSi0",
+        title: "Jensen is back, and Nvidia jumps 31% in a day",
+        description:
+          "Jensen Huang returns as Nvidia's CEO and the stock climbs about 31% in a single day. Plus Z.ai's GLM 5.4 and its clever but underwhelming idea, the worlds people build with Gemini 4 Neon, Google's mysterious Helium teaser, and AI agents holding meetings about quantum computing.",
+        date: "Nov 23, 2026",
+        duration: "5:22",
+      },
+      {
+        id: "g0XzHvliG4c",
+        title: "GPT-6.2 Astra: not the best, and that's the point",
+        description:
+          "OpenAI's new model doesn't chase the frontier: it chases the price, at a fraction of what its rivals charge. The AI race is turning into a race to be cheap and useful, and Google answers by giving away Tasks in Gemini, an agent that does your chores.",
+        date: "Nov 17, 2026",
+        duration: "6:32",
+      },
+      {
+        id: "pYs7EKP39AM",
+        title: "Google is funding its biggest rival, and can't lose",
+        description:
+          "How Google set up its Anthropic bet so it wins either way. Plus Alibaba's disappointing Qwen 4 Max and its promising small open model, OpenAI's physics proofs, ChatGPT Wallet, Apple's health AI study and the GPT-6.2 leaks.",
+        date: "Nov 16, 2026",
+        duration: "13:24",
+      },
+      {
+        id: "p6H0nlp70NU",
+        title: "AI this week: Gemini 4 Hydrogen and Nvidia's CEO exit",
+        description:
+          "Hydrogen is the fastest of the everyday models and far cheaper than Sonnet 5.5, though Terra is cheaper still and Sonnet keeps the lead on computer use. Plus what Jensen Huang's resignation says about Nvidia, Anthropic's IPO chip mix, and Gemini glasses from Google and Samsung.",
+        date: "Nov 13, 2026",
+        duration: "8:59",
+      },
+      {
+        id: "SYJllTDj5xo",
+        title: "Gemini 4 Carbon vs Claude Fable 5.2",
+        description:
+          "Which one should you actually use? Fable 5.2 makes the better thing and makes better calls on its own; Carbon does surprisingly good work for a tiny fraction of the price. And for most people the right pick is neither: Opus 5.5 on a regular plan, with Fable for the big jobs.",
+        date: "Nov 12, 2026",
+        duration: "9:02",
+      },
+      {
+        id: "9ig3i9tJvyc",
+        title: "Claude Fable 5.2: everything you need to know",
+        description:
+          "The strongest model most people can use right now, and cheaper than before, but a planner for the hardest jobs rather than an everyday Opus replacement. Plus an unusually candid safety report about a model that can tell when it is being tested, days before the IPO.",
+        date: "Nov 9, 2026",
+        duration: "10:20",
+      },
+      {
         id: "pUh2gGvOw8E",
         title: "AI this week: Anthropic says AI may soon speed up AI",
         description:
