@@ -35,6 +35,14 @@ export const CHANNELS: Channel[] = [
     about: "The week's AI launches, checked against independent benchmarks.",
     videos: [
       {
+        id: "guswpIDdX7Q",
+        title: "Anthropic just paused its next Claude",
+        description:
+          "Anthropic delays pretraining its next model in a week when AI got faster everywhere else: Amazon's open-weights Ergo, Gemini 4 Live, Cursor becoming Grok Build and OpenAI's shared limits. And Warren Buffett's life as the reminder that the things that matter compound slowly.",
+        date: "Dec 4, 2026",
+        duration: "10:02",
+      },
+      {
         id: "DMS_0K6P2l8",
         title: "Opus 5.6 leaks, and Tidal deletes 27 million AI songs",
         description:
