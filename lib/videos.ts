@@ -35,6 +35,30 @@ export const CHANNELS: Channel[] = [
     about: "The week's AI launches, checked against independent benchmarks.",
     videos: [
       {
+        id: "006e1fwk4I4",
+        title: "AI this week: live voice, AI music and the safety fight",
+        description:
+          "ChatGPT goes live, Google makes music with Lyria, and teams of agents start working together, which makes the fight over who oversees AI more urgent. The week AI got more conversational and creative while its makers and governments argued over control.",
+        date: "Dec 22, 2026",
+        duration: "11:37",
+      },
+      {
+        id: "NzzZ_BA8JcM",
+        title: "OpenAI Skydive: AI leaves the chat box",
+        description:
+          "Skydive, Claude's Home Screen widgets and Google's Gemini agent all launched within about two and a half hours of each other. AI is moving out of the chat window, into your screen, onto your Home Screen and into your day: impressive first versions, real limits, and the direction is the story.",
+        date: "Dec 14, 2026",
+        duration: "8:50",
+      },
+      {
+        id: "ioShAllK-Oc",
+        title: "The wildest month in AI",
+        description:
+          "A 29-minute special: Jensen Huang's three hours under oath on whether America's most strategic chips leaked to China, Nvidia admitting control failures and cutting his pay to $1, AI finding cracks in internet encryption, and every other story since the start of December.",
+        date: "Dec 14, 2026",
+        duration: "29:15",
+      },
+      {
         id: "guswpIDdX7Q",
         title: "Anthropic just paused its next Claude",
         description:
