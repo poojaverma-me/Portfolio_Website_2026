@@ -35,6 +35,14 @@ export const CHANNELS: Channel[] = [
     about: "The week's AI launches, checked against independent benchmarks.",
     videos: [
       {
+        id: "nBPW23BWCog",
+        title: "Claude Opus 5.6 vs Sonnet 5.6: why pay when this is free?",
+        description:
+          "Anthropic's new pair compared on 3D design, coding and visual demos. The free Sonnet is surprisingly powerful: start there for clearly marked edits, try Opus where the model has to work out the design itself, and judge the upgrade by how much fixing each result needs.",
+        date: "Dec 22, 2026",
+        duration: "6:26",
+      },
+      {
         id: "006e1fwk4I4",
         title: "AI this week: live voice, AI music and the safety fight",
         description:
